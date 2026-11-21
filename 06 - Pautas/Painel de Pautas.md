@@ -2056,6 +2056,7 @@ A pesquisa acadêmica reforça que a identificação com o clube, o comprometime
 - **Cobertura no evento:** pré-jogo pela manhã; pós-jogo; análise jornalística; Depois do Apito; Raio-X Tático.
 - **Pré-jogo publicado em 21/11/2026.** "A conta para o decacampeonato, os desfalques e o que cada time precisa fazer". URL e ficha registradas na publicação confirmada. [[2026-11-21 - Pré-jogo Palmeiras x Flamengo - cenário]].
 - **Escalação confirmada publicada em 21/11/2026.** Flamengo com Plata e Paquetá; Carrascal no banco. URL e ficha registradas na publicação confirmada. [[2026-11-21 - Escalação confirmada Flamengo x Palmeiras]].
+- **Pós-jogo publicado em 21/11/2026.** Flamengo 1 x 1 Palmeiras; Samuel Lino marca e Rubro-Negro conquista o decacampeonato. URL e ficha registradas na publicação confirmada. [[2026-11-21 - Pós-jogo Palmeiras 1x1 Flamengo - deca]].
 - **Fla Tirinhas:** pauta transferida de 20/11 para 21/11 por determinação do editor. **Tema a definir**; produção e publicação previstas para 21/11.
 - **Reportagem Fla10 — O Flamengo que arrecada mais, mas precisa rever sua estratégia financeira:** **transferida de 20/11 para 21/11 por decisão do editor.** Apuração documental e redação pendentes; mesma base de checagem da ficha [[2026-11-09 - Reportagem Fla10 - financas]].
 - **Classificação editorial:** futebol masculino profissional — equipe principal.
@@ -3515,6 +3516,18 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Conteúdo:** Rossi; Varela, Léo Ortiz, Danilo e Alex Sandro; Jorginho, Paquetá e Arrascaeta; Plata, Pedro e Lino; reservas; cenário do título; transmissão.
 - **Revisão pós-publicação:** (1) "Everton Araújo" → "Evertton Araújo"; (2) "a defesa tem Rossi como goleiro" — impreciso; (3) conferir o número 11 de Paquetá; (4) padronizar abreviações do banco; (5) cosméticos.
 - **Ficha editorial:** [[2026-11-21 - Escalação confirmada Flamengo x Palmeiras]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Pós-jogo do decacampeonato (21/11/2026)
+
+- **Estado:** publicada em 21/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo é decacampeão brasileiro! Samuel Lino marca, e Rubro-Negro conquista o título na casa do Palmeiras*.
+- **URL pública:** https://fla10.news/noticias/flamengo-e-decacampeao-brasileiro-samuel-lino-marca-e-rubro-negro-conquista-o-titulo-na-casa-do-palmeiras
+- **Formato:** Pós-jogo — Brasileirão. Autoria: Redação Fla10.
+- **Conteúdo:** 1 a 1; gols de Arias e Samuel Lino; 80 x 74; bicampeonato e decacampeonato; lista dos dez títulos; campanha de reação; primeiro pentacampeão da era dos pontos corridos.
+- **Revisão pós-publicação:** (1) ficha técnica incompleta (sem público, renda, cartões, escalações e arbitragem); (2) chamada "VEJA O GOL..." sem link; (3) imagens "Reprodução - geTV" — conferir direito de uso; (4) confirmar a afirmação de primeiro pentacampeão da era dos pontos corridos; (5) erro do rascunho da IA ("14 de vantagem" em vez de seis); (6) cosméticos.
+- **Ficha editorial:** [[2026-11-21 - Pós-jogo Palmeiras 1x1 Flamengo - deca]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
 
 ## Publicação confirmada — Bustos de Arrascaeta e Bruno Henrique na Gávea (15/11/2026)

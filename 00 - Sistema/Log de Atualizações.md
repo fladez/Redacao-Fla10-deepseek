@@ -1940,6 +1940,16 @@ Registro resumido de alterações relevantes no vault. O histórico completo de 
 - Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo do portal não foi alterado por esta operação.
 
 
+## 2026-11-21 — Publicação confirmada: pós-jogo do decacampeonato
+- O editor confirmou a publicação e forneceu a URL.
+- Matéria: **“Flamengo é decacampeão brasileiro! Samuel Lino marca, e Rubro-Negro conquista o título na casa do Palmeiras”**, seção Brasileirão, autoria de Redação Fla10.
+- **URL pública:** https://fla10.news/noticias/flamengo-e-decacampeao-brasileiro-samuel-lino-marca-e-rubro-negro-conquista-o-titulo-na-casa-do-palmeiras
+- **Conteúdo:** 1 a 1; gols de Arias e Samuel Lino; 80 x 74; bicampeonato e decacampeonato; lista dos dez títulos; campanha de reação; primeiro pentacampeão da era dos pontos corridos.
+- **Revisão pós-publicação (achados para o editor):** (1) ficha técnica incompleta; (2) chamada "VEJA O GOL..." sem link; (3) imagens "Reprodução - geTV" — conferir direito de uso; (4) confirmar a afirmação de primeiro pentacampeão da era dos pontos corridos; (5) erro do rascunho da IA ("14 de vantagem" em vez de seis); (6) cosméticos do site.
+- Ficha da pauta criada; Painel e Log atualizados.
+- Alterações documentais realizadas no GitHub, branch `main`. A sincronização do vault local do Obsidian não foi verificada; o conteúdo do portal não foi alterado por esta operação.
+
+
 ## 2026-11-20 — Publicação confirmada: explicador dos cenários do título
 - O editor confirmou a publicação e forneceu a URL.
 - Matéria: **“A um empate do título: os cenários do Flamengo para ser campeão no sábado”**, seção Brasileirão, autoria de Thiago Silva.
