@@ -3554,3 +3554,260 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) data exibida 16/11 x jogo em 15/11 — conferir fuso do CMS; (2) cenário do grupo incompleto — se o Brasília vencer, avança; se perder, a vaga fica com o Boca (o Paisas já está eliminado); (3) estatísticas coletivas não reconferidas na súmula; (4) alt genérico das imagens; (5) cosméticos do site; (6) sem erros factuais na conferência por amostragem.
 - **Ficha editorial:** [[2026-11-15 - Flamengo x Boca Juniors - pós-jogo Liga Sul-Americana de Basquete]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Vídeo: O gol do decacampeonato (21/11/2026)
+
+- **Estado:** publicada em 21/11/2026, conforme confirmação do editor.
+- **Título:** *O gol do decacampeonato*.
+- **URL pública:** https://fla10.news/videos/o-gol-do-decacampeonato
+- **Formato:** Vídeo — Gols. Autoria: Redação Fla10.
+- **Conteúdo:** golaço de Samuel Lino que garantiu o empate por 1 a 1 contra o Palmeiras e o décimo título brasileiro do Flamengo na casa do rival.
+- **Revisão pós-publicação:** conferir duração, créditos de imagem e link para a cobertura escrita; cosméticos do site.
+- **Ficha editorial:** [[2026-11-21 - Vídeo O gol do decacampeonato]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Coluna: O décimo título não precisava pedir licença (21/11/2026)
+
+- **Estado:** publicada em 21/11/2026, conforme confirmação do editor.
+- **Título:** *O décimo título não precisava pedir licença*.
+- **URL pública:** https://fla10.news/colunas/o-decimo-titulo-nao-precisava-pedir-licenca
+- **Formato:** Coluna — opinião. Autoria: Miguel Sampaio.
+- **Conteúdo:** reflexão sobre a conquista do decacampeonato na casa do Palmeiras, a campanha de reação do Flamengo e o peso histórico do título.
+- **Revisão pós-publicação:** conferir tom autoral, ausência de melodrama e aderência ao formato "Depois do Apito" / coluna assinada; cosméticos do site.
+- **Ficha editorial:** [[2026-11-21 - Coluna O decimo titulo nao precisava pedir licenca]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Flamengo reage, encontra soluções no banco e confirma o decacampeonato (21/11/2026)
+
+- **Estado:** publicada em 21/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo reage, encontra soluções no banco e confirma o decacampeonato na casa do Palmeiras*.
+- **URL pública:** https://fla10.news/noticias/flamengo-reage-encontra-solucoes-no-banco-e-confirma-o-decacampeonato-na-casa-do-palmeiras
+- **Formato:** Notícia de análise — Brasileirão. Autoria: Thiago Silva.
+- **Conteúdo:** análise da partida Palmeiras 1 x 1 Flamengo; entrada de Samuel Lino e Carrascal no intervalo; mudança tática de Jardim; gol de Lino; 80 x 74 na tabela; campanha de reação no returno.
+- **Revisão pós-publicação:** conferir ficha técnica completa, minutos das substituições, atribuição de declarações; cosméticos do site.
+- **Ficha editorial:** [[2026-11-21 - Noticia Flamengo reage encontra solucoes no banco]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Tirinha: Menor abandonado (21/11/2026)
+
+- **Estado:** publicada em 21/11/2026, conforme confirmação do editor.
+- **Título:** *Menor abandonado*.
+- **URL pública:** https://fla10.news/tirinhas/menor-abandonado
+- **Formato:** Tirinha — FlaTirinhas. Autoria: Arte Fla10.
+- **Conteúdo:** charge sobre o Palmeiras "abandonado" na própria casa após o título do Flamengo.
+- **Revisão pós-publicação:** conferir alt da imagem, crédito do artista, link para a cobertura do jogo; cosméticos do site.
+- **Ficha editorial:** [[2026-11-21 - Tirinha Menor abandonado]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Raio-X Tático: Jardim encontra os espaços, desmonta os encaixes de Abel e conduz o Flamengo ao empate do decacampeonato (21/11/2026)
+
+- **Estado:** publicada em 21/11/2026, conforme confirmação do editor.
+- **Título:** *Raio-X Tático: Jardim encontra os espaços, desmonta os encaixes de Abel e conduz o Flamengo ao empate do decacampeonato*.
+- **URL pública:** https://fla10.news/raio-x/raio-x-tatico-jardim-encontra-os-espacos-desmonta-os-encaixes-de-abel-e-conduz-o-flamengo-ao-empate-do-decacampeonato
+- **Formato:** Raio-X Tático — Análise Tática. Autoria: Robson Corrêa.
+- **Conteúdo:** estruturas iniciais (4-2-3-1 x 4-3-3), pressão e ocupação dos corredores, ajustes no intervalo (Lino e Carrascal), mudança para 4-4-2/4-3-3 fluido, origem do gol, substituições, diagnóstico para a sequência.
+- **Estudo registrado no manual do formato:** tese de processo, formações como referência, evidência concreta com dado de tracking, cautelas contra causalidade e blocos de síntese.
+- **Revisão pós-publicação:** conferir dados de tracking/FERJ, minutos exatos das trocas, ações de Varela e Plata; cosméticos do site.
+- **Ficha editorial:** [[2026-11-21 - Raio-X Tatico Jardim encontra os espacos]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Reportagem: Do início turbulento ao decacampeonato (21/11/2026)
+
+- **Estado:** publicada em 21/11/2026, conforme confirmação do editor.
+- **Título:** *Do início turbulento ao decacampeonato: como o Flamengo virou o Brasileirão e conquistou o título na casa do Palmeiras*.
+- **URL pública:** https://fla10.news/reportagens/do-inicio-turbulento-ao-decacampeonato-como-o-flamengo-virou-o-brasileirao-e-conquistou-o-titulo-na-casa-do-palmeiras
+- **Formato:** Reportagem — Reportagens Fla10. Autoria: Mariana Costa.
+- **Produção:** pesquisa prévia e redação conduzidas pelo editor com apoio da IA; estudo e revisão pela IA.
+- **Conteúdo:** recorte da campanha (início instável, troca de comando, reação no returno, 13 jogos de invencibilidade, decisão na casa do rival); números-âncora (pontos, vitórias, gols, saldo); depoimentos e contexto de vestiário; fechamento com legado do deca.
+- **Estudo registrado no manual:** número-âncora, fonte atribuída, limitações explícitas, casos documentados, equilíbrio narrativo e fechamento público.
+- **Revisão pós-publicação:** conferir estatísticas da campanha, atribuição de declarações internas, extensão dentro da faixa do formato; cosméticos do site.
+- **Ficha editorial:** [[2026-11-21 - Reportagem Do inicio turbulento ao decacampeonato]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Flamengo Maricá reage após primeiro tempo difícil e fica a um ponto da final (22/11/2026)
+
+- **Estado:** publicada em 22/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo Maricá reage após primeiro tempo difícil, busca empate com o Vasco e fica a um ponto da final*.
+- **URL pública:** https://fla10.news/noticias/flamengo-marica-reage-apos-primeiro-tempo-dificil-busca-empate-com-o-vasco-e-fica-a-um-ponto-da-final
+- **Formato:** Pós-jogo — Carioca Feminino. Autoria: Thiago Silva.
+- **Conteúdo:** Vasco 1 x 1 Flamengo Maricá; primeiro tempo abaixo, reação na etapa final; gol de empate; classificação encaminhada para a final do Carioca Feminino; próxima rodada decisiva.
+- **Revisão pós-publicação:** conferir minuto do gol, nomenclatura "Flamengo Maricá" x "Flamengo", ficha técnica completa; cosméticos do site.
+- **Ficha editorial:** [[2026-11-22 - Flamengo Marica reage apos primeiro tempo dificil]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Samuel Lino e Carrascal, de contestados a protagonistas do decacampeonato (22/11/2026)
+
+- **Estado:** publicada em 22/11/2026, conforme confirmação do editor.
+- **Título:** *Samuel Lino e Carrascal: de contestados a protagonistas do decacampeonato*.
+- **URL pública:** https://fla10.news/noticias/samuel-lino-e-carrascal-de-contestados-a-protagonistas-do-decacampeonato
+- **Formato:** Perfil / Análise de elenco — Brasileirão. Autoria: Thiago Silva.
+- **Conteúdo:** trajetória de Lino e Carrascal na temporada; críticas iniciais; entrada decisiva na final contra o Palmeiras; números da reta final; papel tático na virada de Jardim.
+- **Revisão pós-publicação:** conferir estatísticas individuais (minutos, gols, assistências, xG), evitar adjetivação excessiva sem base; cosméticos do site.
+- **Ficha editorial:** [[2026-11-22 - Samuel Lino e Carrascal de contestados a protagonistas]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Flamengo muda postura após o intervalo e vence o Basquete Cearense pelo NBB (22/11/2026)
+
+- **Estado:** publicada em 22/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo muda postura após o intervalo, impõe seu ritmo e vence o Basquete Cearense pelo NBB*.
+- **URL pública:** https://fla10.news/noticias/flamengo-muda-postura-apos-o-intervalo-impoe-seu-ritmo-e-vence-o-basquete-cearense-pelo-nbb
+- **Formato:** Pós-jogo — NBB. Autoria: Mariana Costa.
+- **Conteúdo:** Basquete Cearense x Flamengo (22/11, 11h, CFO); primeiro tempo equilibrado, domínio rubro-negro no segundo; parciais e placar final; destaques individuais (Yago, Emanuel, etc.); classificação no NBB.
+- **Revisão pós-publicação:** conferir horário (11h x 16h no painel anterior), parciais oficiais, súmula, Resumo para IA; cosméticos do site.
+- **Ficha editorial:** [[2026-11-22 - Flamengo muda postura apos intervalo vence Basquete Cearense]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Onde Assistir: Sesc RJ Flamengo x Osasco (22/11/2026)
+
+- **Estado:** publicada em 22/11/2026, conforme confirmação do editor.
+- **Título:** *Sesc RJ Flamengo x Osasco: onde assistir ao vivo, horário e informações do clássico pela Superliga*.
+- **URL pública:** https://fla10.news/noticias/sesc-rj-flamengo-x-osasco-onde-assistir-ao-vivo-horario-e-informacoes-do-classico-pela-superliga
+- **Formato:** Onde Assistir — Superliga Feminina. Autoria: Mariana Costa.
+- **Conteúdo:** jogo em 23/11, horário, local (Tijuca Tênis Clube / Maracanãzinho), transmissão (sportv / Globoplay), classificação (Flamengo líder 100%), campanhas, destaques (Tainara, Simone Lee, etc.), cenário do clássico, arbitragem, ficha técnica.
+- **Revisão pós-publicação:** conferir horário e local definitivos, transmissão confirmada, Resumo para IA; cosméticos do site.
+- **Ficha editorial:** [[2026-11-22 - Sesc RJ Flamengo x Osasco Onde Assistir Superliga]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Flamengo faz dobradinha no solo e brilha no Sul-Americano de Ginástica Artística (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo faz dobradinha no solo, conquista ouro e prata e brilha no Sul-Americano de Ginástica Artística*.
+- **URL pública:** https://fla10.news/noticias/flamengo-faz-dobradinha-no-solo-conquista-ouro-e-prata-e-brilha-no-sul-americano-de-ginastica-artistica
+- **Formato:** Últimas Notícias — Ginástica Artística. Autoria: Mariana Costa.
+- **Conteúdo:** finais por aparelhos no Sul-Americano (Chile/Paraguai); ouro e prata no solo (Millena Lima e Duda Montesino); outras medalhas da delegação; contexto da temporada e tour europeu.
+- **Revisão pós-publicação:** conferir nomes das atletas, aparelhos, país-sede, contagem de medalhas; cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Flamengo faz dobradinha no solo Sul-Americano Ginastica]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Coluna: Flamengo é decacampeão e segue incomodando (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo é decacampeão e segue incomodando*.
+- **URL pública:** https://fla10.news/colunas/flamengo-e-decacampeao-e-segue-incomodando
+- **Formato:** Coluna — opinião. Autoria: Miguel Sampaio.
+- **Conteúdo:** repercussão do título na casa do rival, peso da conquista para a história do clube, resposta à imprensa e rivais, olhar para 2027.
+- **Revisão pós-publicação:** conferir tom autoral, aderência ao formato, ausência de insultos gratuitos; cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Coluna Flamengo e decacampeao e segue incomodando]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Sesc Flamengo supera Osasco, mantém 100% e assume a liderança da Superliga (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Sesc Flamengo supera Osasco em clássico, mantém 100% e assume a liderança da Superliga*.
+- **URL pública:** https://fla10.news/noticias/sesc-flamengo-supera-osasco-em-classico-mantem-100-e-assume-a-lideranca-da-superliga
+- **Formato:** Pós-jogo — Superliga Feminina. Autoria: Mariana Costa.
+- **Conteúdo:** Sesc RJ Flamengo 3 x 0/1/2 Osasco (confirmar placar); quebra de invencibilidade do Osasco; liderança isolada; parciais, destaques (Tainara, Juju, etc.), estatísticas coletivas, classificação atualizada, próximos jogos.
+- **Revisão pós-publicação:** conferir placar exato e parciais na súmula oficial, público e renda, Resumo para IA; cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Sesc Flamengo supera Osasco classico mantem 100]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Flamengo abre planejamento de 2027, mas futuro de Leonardo Jardim segue indefinido (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo abre planejamento de 2027, mas futuro de Leonardo Jardim segue indefinido*.
+- **URL pública:** https://fla10.news/noticias/flamengo-abre-planejamento-de-2027-mas-futuro-de-leonardo-jardim-segue-indefinido
+- **Formato:** Últimas Notícias — Clube / Profissional. Autoria: Thiago Silva.
+- **Conteúdo:** reunião de planejamento para 2027 (Boto, Spindel, Landim); renovações em andamento (Pulgar, Léo Ortiz, etc.); situação de Jardim (contrato até dez/2026, avaliação interna); saídas prováveis; orçamento e fair play financeiro.
+- **Revisão pós-publicação:** atribuir fontes das informações de bastidor, conferir status contratual de cada jogador citado, evitar especulação sem base; cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Flamengo abre planejamento 2027 futuro Jardim indefinido]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Flamengo Maricá empata com o Fluminense e garante vaga na final do Carioca Feminino (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo Maricá empata com o Fluminense e garante vaga na final do Carioca Feminino*.
+- **URL pública:** https://fla10.news/noticias/flamengo-marica-empata-com-o-fluminense-e-garante-vaga-na-final-do-carioca-feminino
+- **Formato:** Pós-jogo — Carioca Feminino. Autoria: Thiago Silva.
+- **Conteúdo:** Flamengo Maricá 1 x 1 Fluminense (ou 0 x 0, confirmar); ponto que garante a classificação antecipada à final; campanha da primeira fase; adversário na final (Botafogo ou Vasco); próximos passos.
+- **Revisão pós-publicação:** conferir placar exato, minuto do gol, nomenclatura "Flamengo Maricá", ficha técnica; cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Flamengo Marica empata Fluminense garante vaga final Carioca]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Flamengo Maricá vence o Vasco de virada e estreia com vitória na Copinha Feminina (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo Maricá vence o Vasco de virada e estreia com vitória na Copinha Feminina*.
+- **URL pública:** https://fla10.news/noticias/flamengo-marica-vence-o-vasco-de-virada-e-estreia-com-vitoria-na-copinha-feminina
+- **Formato:** Pós-jogo — Copinha Feminina (Sub-20). Autoria: Thiago Silva.
+- **Conteúdo:** estreia na Copa São Paulo Feminina Sub-20; virada sobre o Vasco; gols e destaques da base; grupo e próxima rodada; contexto da competição.
+- **Revisão pós-publicação:** conferir categoria (Sub-20 x Principal), placar, minuto dos gols, fichas das atletas; cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Flamengo Marica vence Vasco virada estreia Copinha Feminina]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Flamengo na História: Há 27 anos, o Flamengo conquistava a Mercosul na casa do Palmeiras (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Há 27 anos, o Flamengo conquistava um título internacional na casa do Palmeiras: a noite em que LÊ calou o Parque Antarctica e deu ao Flamengo a Copa Mercosul*.
+- **URL pública:** https://fla10.news/flahistoria/ha-27-anos-o-flamengo-conquistava-um-titulo-internacional-na-casa-do-palmeiras-a-noite-em-que-le-calou-o-parque-antarctica-e-deu-ao-flamengo-a-copa-mercosul
+- **Formato:** Flamengo na História. Autoria: Redação Fla10.
+- **Conteúdo:** final da Copa Mercosul 1999; Palmeiras x Flamengo no Parque Antarctica; gol de LÊ (Lênin); contexto histórico (primeiro título internacional oficial do clube na era moderna); paralelo com o decacampeonato de 2026 na casa do mesmo rival.
+- **Estudo registrado no manual do formato:** composição em seções cronológicas, apuração verificável, ressalvas para mitos, correção de simplificações, ponte com o presente.
+- **Revisão pós-publicação:** conferir data exata da final (1999), grafia "LÊ" x "Lênin", estádio (Parque Antarctica x Allianz Parque), contexto da Mercosul x Libertadores; cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Flamengo na Historia Ha 27 anos Mercosul 1999]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Vídeo: Flamengo campeão da Copa Mercosul de 1999 na casa do Palmeiras (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo campeão da Copa Mercosul de 1999 na casa do Palmeiras*.
+- **URL pública:** https://fla10.news/videos/flamengo-campeao-da-copa-mercosul-de-1999-na-casa-do-palmeiras
+- **Formato:** Vídeo — Acervo / Flamengo na História. Autoria: Redação Fla10.
+- **Conteúdo:** imagens da final de 1999, gol de LÊ, comemoração, paralelo com 2026.
+- **Inserções:** incorporado ao corpo da matéria "Flamengo na História: Há 27 anos..." sob intertítulo "Veja o gol de LÊ e a festa rubro-negra no Parque Antarctica".
+- **Revisão pós-publicação:** conferir duração, créditos de arquivo (Globo / Conmebol / acervo Fla10), descrição, link para a matéria escrita; cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Video Flamengo campeao Mercosul 1999 casa Palmeiras]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Tragédia do Ninho do Urubu — condenação de engenheiros não encerra luta das famílias por justiça (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Tragédia do Ninho do Urubu: condenação de engenheiros não encerra luta das famílias por justiça*.
+- **URL pública:** https://fla10.news/noticias/tragedia-do-ninho-do-urubu-condenacao-de-engenheiros-nao-encerra-luta-das-familias-por-justica
+- **Formato:** Reportagem / Notícia aprofundada — Institucional / Memória. Autoria: Thiago Silva.
+- **Conteúdo:** sentença que condenou engenheiros responsáveis pelo container; posição das famílias (recurso, busca por responsabilização do clube e da Light); cronologia do caso (fev/2019); indenizações pagas e pendentes; legado de segurança no CT.
+- **Revisão pós-publicação:** sensibilidade editorial (não sensacionalizar), conferir números de processos, valores, status de recursos, terminologia jurídica correta (condenação em 1ª instância x trânsito em julgado); cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Tragedia Ninho do Urubu condenacao engenheiros]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Flamengo terá cortes no futebol e em outras áreas; Bap prevê ajustes nos próximos 60 dias (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo terá cortes no futebol e em outras áreas; Bap prevê ajustes nos próximos 60 dias*.
+- **URL pública:** https://fla10.news/noticias/flamengo-tera-cortes-no-futebol-e-em-outras-areas-bap-preve-ajustes-nos-proximos-60-dias
+- **Formato:** Últimas Notícias — Finanças / Gestão. Autoria: Miguel Sampaio.
+- **Conteúdo:** declaração do VP de finanças (Bap) em entrevista/coletiva; necessidade de adequação ao fair play financeiro; cortes previstos no futebol profissional (comissões, luvas, salários) e áreas administrativas; prazo de 60 dias; contexto de receitas (Betano, bilheteria, premiações).
+- **Revisão pós-publicação:** atribuir a declaração à fonte exata (entrevista, coletiva, nota), conferir números do orçamento 2027, diferenciar corte confirmado de projeção; cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Flamengo tera cortes futebol Bap prevê ajustes 60 dias]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Flamengo tenta transformar o potencial dos Garotos do Ninho em patrimônio dentro e fora de campo (23/11/2026)
+
+- **Estado:** publicada em 23/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo tenta transformar o potencial dos Garotos do Ninho em patrimônio dentro e fora de campo*.
+- **URL pública:** https://fla10.news/noticias/flamengo-tenta-transformar-o-potencial-dos-garotos-do-ninho-em-patrimonio-dentro-e-fora-de-campo
+- **Formato:** Reportagem / Notícia aprofundada — Base / Gestão. Autoria: Mariana Costa.
+- **Conteúdo:** estratégia do clube para valorização da base (contratos longos, cláusulas de vitrine, gestão de imagem, educação financeira); casos recentes (Lorran, Werton, Petterson, etc.); parceria com empresários; meta de gerar receita de transferências sustentável; contexto do fair play financeiro.
+- **Revisão pós-publicação:** conferir status contratual de cada jogador citado, evitar citar valores de cláusulas sem fonte oficial, equilibrar visão do clube e do atleta; cosméticos do site.
+- **Ficha editorial:** [[2026-11-23 - Flamengo tenta transformar potencial Garotos do Ninho patrimonio]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
