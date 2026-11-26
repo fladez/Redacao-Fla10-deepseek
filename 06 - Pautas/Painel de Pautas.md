@@ -3824,3 +3824,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir se recorte de 36 jogos (não 38) está explícito no lead e ao longo do texto; (2) atribuir claramente Statz.ai vs. FotMob — modelos diferentes, não somar; (3) xPts +13,2 vs Palmeiras +14 — contextualizar que ambos overperformaram, Flamengo lidera projeção; (4) PPDA: ausência declarada corretamente, não confundir com tempo de bola rolando; (5) glossário: conferir definições técnicas; (6) cosméticos do site (alts de imagem, legendas).
 - **Ficha editorial:** [[2026-11-26 - Reportagem Campanha do deca nos numeros xG xGA]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Coluna: Entre as vaias e os aplausos, o futebol não costuma esperar (26/11/2026)
+
+- **Estado:** publicada em 26/11/2026, conforme confirmação do editor.
+- **Título:** *Entre as vaias e os aplausos, o futebol não costuma esperar*.
+- **URL pública:** https://fla10.news/colunas/entre-as-vaias-e-os-aplausos-o-futebol-nao-costuma-esperar
+- **Formato:** Coluna de opinião — "Depois do Apito" (caderno). Autoria: Miguel Sampaio.
+- **Conteúdo:** reflexão sobre a trajetória de Samuel Lino no Flamengo — contestado em 2025 mesmo após gol de título, protagonista do gol do decacampeonato em 2026 contra o Palmeiras; crítica ao julgamento apressado da torcida, à impaciência que vira sentença definitiva, ao ciclo retroalimentação pressão-erro-insegurança; defesa de que cobrar não é decretar fim de carreira; "o futebol não precisa deixar de cobrar. Talvez precise apenas aprender que nem toda história se revela no primeiro capítulo."
+- **Referências internas:** links para colunas "O décimo título não precisou pedir licença" (21/11) e "O Flamengo está muito perto da taça" (18/11).
+- **Revisão pós-publicação:** (1) tom autoral e memória afetiva sem melodrama — conferir aderência ao formato "Depois do Apito"; (2) evitar generalizações sobre "a torcida" — distinguir parcela barulhenta de totalidade; (3) cosmetics do site (alt da imagem de ilustração, bio do autor no rodapé); (4) conferir se "0 acessos" é dado real ou placeholder do CMS.
+- **Ficha editorial:** [[2026-11-26 - Coluna Entre as vaias e os aplausos o futebol nao costuma esperar]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
