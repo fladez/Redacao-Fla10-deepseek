@@ -3811,3 +3811,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** conferir status contratual de cada jogador citado, evitar citar valores de cláusulas sem fonte oficial, equilibrar visão do clube e do atleta; cosméticos do site.
 - **Ficha editorial:** [[2026-11-23 - Flamengo tenta transformar potencial Garotos do Ninho patrimonio]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Reportagem: A campanha do deca nos números — Flamengo lidera em xG, xGA e confirma superioridade nas métricas avançadas (26/11/2026)
+
+- **Estado:** publicada em 26/11/2026, conforme confirmação do editor.
+- **Título:** *A campanha do deca nos números: Flamengo lidera em xG, xGA e confirma superioridade nas métricas avançadas*.
+- **URL pública:** https://fla10.news/noticias/a-campanha-do-deca-nos-numeros-flamengo-lidera-em-xg-xga-e-confirma-superioridade-nas-metricas-avancadas
+- **Formato:** Reportagem analítica / Data Journalism — Reportagens Fla10. Autoria: Miguel Sampaio.
+- **Conteúdo:** levantamento de 36 partidas do Brasileirão 2026 (dados Statz.ai / Sportmonks) — Flamengo líder em xG (63,3), xGA (35,1), xGD (+28,3) e xPts (66,8); 74 gols marcados (xG +10,7), 31 sofridos (xGA -4,1), 80 pontos conquistados (xPts +13,2); 14 jogos sem sofrer gols (FBref), Rossi 76% aproveitamento nas defesas; individuais FotMob: Pedro 20 gols / 19,4 xG, Lino 13 gols / 7,8 xG, Carrascal 8 gols / 7,2 xG, Arrascaeta 4 gols / 7,1 xG; PPDA não consolidado publicamente — não afirmado; Opta/CBF Academy: maior tempo de bola rolando (57'39"); glossário de métricas avançadas incluído.
+- **Fontes primárias:** Statz.ai (Sportmonks) — 36 jogos; FBref — defesas, clean sheets; FotMob — xG individual; Opta/CBF Academy — tempo de bola rolando.
+- **Revisão pós-publicação:** (1) conferir se recorte de 36 jogos (não 38) está explícito no lead e ao longo do texto; (2) atribuir claramente Statz.ai vs. FotMob — modelos diferentes, não somar; (3) xPts +13,2 vs Palmeiras +14 — contextualizar que ambos overperformaram, Flamengo lidera projeção; (4) PPDA: ausência declarada corretamente, não confundir com tempo de bola rolando; (5) glossário: conferir definições técnicas; (6) cosméticos do site (alts de imagem, legendas).
+- **Ficha editorial:** [[2026-11-26 - Reportagem Campanha do deca nos numeros xG xGA]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
