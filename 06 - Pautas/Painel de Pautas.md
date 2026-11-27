@@ -3837,3 +3837,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) tom autoral e memória afetiva sem melodrama — conferir aderência ao formato "Depois do Apito"; (2) evitar generalizações sobre "a torcida" — distinguir parcela barulhenta de totalidade; (3) cosmetics do site (alt da imagem de ilustração, bio do autor no rodapé); (4) conferir se "0 acessos" é dado real ou placeholder do CMS.
 - **Ficha editorial:** [[2026-11-26 - Coluna Entre as vaias e os aplausos o futebol nao costuma esperar]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Onde Assistir: Flamengo x Fluminense — final do Carioca Feminino (27/11/2026)
+
+- **Estado:** publicada em 27/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo x Fluminense: onde assistir à final do Carioca Feminino*.
+- **URL pública:** https://fla10.news/noticias/flamengo-x-fluminense-onde-assistir-a-final-do-carioca-feminino
+- **Formato:** Onde Assistir — Serviço de jogo (Feminino). Autoria: Thiago Silva.
+- **Conteúdo:** jogo de ida da final do Carioca Feminino — Flamengo Maricá x Fluminense, 27/11/2026, 15h, Estádio Municipal João Saldanha (Cordeirinho, Maricá); entrada gratuita; transmissão confirmada: FlamengoTV (YouTube); jogo de volta: 30/11, 15h, Estádio Marcelo Vieira (Xerém); contexto: Fla 2º e Flu 1º na 2ª fase (ambos 11 pts); empate 1x1 na última rodada (Sochor / Fernanda); prováveis escalações das duas equipes; ficha técnica completa.
+- **Apuração registrada:** transmissão confirmada pelo canal oficial; horário e local confirmados pela FERJ/FFC; prováveis escalações baseadas na última rodada; arbitragem não informada na publicação.
+- **Revisão pós-publicação:** (1) conferir se arbitragem foi divulgada posteriormente e se deve ser adicionada; (2) "Flamengo Maricá" vs "Flamengo" — padronizar nomenclatura ao longo do texto; (3) confirmar se transmissão é exclusiva FlamengoTV ou se há outras plataformas; (4) alt das imagens e créditos (Arte Fla10 / Marina Garcia/FFC); (5) cosméticos do site.
+- **Ficha editorial:** [[2026-11-27 - Onde Assistir Flamengo x Fluminense final Carioca Feminino]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
