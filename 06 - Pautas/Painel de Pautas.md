@@ -3863,3 +3863,17 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) "Meninas da Gávea" em peça informativa — padrão editorial é "Flamengo Maricá" para equipe principal feminina; (2) conferir se arbitragem foi divulgada e se deve ser adicionada; (3) confirmar se há mais plataformas de transmissão (ex.: FlamengoTV, CazéTV); (4) alt das imagens e créditos (Divulgação CRF); (5) cosméticos do site.
 - **Ficha editorial:** [[2026-11-27 - Onde Assistir Taruma x Flamengo Marica Copinha Feminina]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Reportagem: Flamengo de Bap corta o futuro para preservar o presente (27/11/2026)
+
+- **Estado:** publicada em 27/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo de Bap corta o futuro para preservar o presente: a conta da gestão chega aos esportes olímpicos, ao futebol feminino e à base*.
+- **URL pública:** https://fla10.news/noticias/flamengo-de-bap-corta-o-futuro-para-preservar-o-presente-a-conta-da-gestao-chega-aos-esportes-olimpicos-ao-futebol-feminino-e-a-base
+- **Formato:** Reportagem / Análise de gestão — Clube / Institucional. Autoria: Redação Fla10.
+- **Conteúdo:** análise crítica da política de cortes da gestão Bap — encerramento da base do vôlei masculino (2027), corte prévio de canoagem e pararemo (jan/2026), redução no judô (sub-13/sub-15) e natação; futebol feminino transferido para esportes olímpicos (mar/2025), déficit de R$ 11 mi, parceria Maricá (R$ 10 mi/ano, set/2026); base masculina: demissão em massa (jan/2025), reformulação metodológica, resultados ruins em 2026 (sub-20: 10º no Brasileiro, final da Libertadores perdida; sub-17: eliminações, goleada 5x0 pro Vasco), arrecadação de vendas R$ 171,6 mi (meta R$ 250 mi), apenas 23/110 gols do profissional com participação da base; Betano: perda de R$ 403 mi no faturamento 2027 (R$ 140 mi recomponíveis, R$ 260 mi exigem cortes); pergunta central: gestão preserva futuro esportivo ou só reduz despesas?
+- **Fontes/referências:** nota do Flamengo sobre vôlei; Comunicação da Comissão de Mães/Responsáveis; declarações de Bap (cortes 60 dias, Betano, déficit futebol feminino); declarações de Boto (desconhecimento futebol feminino); dados orçamentários e de arrecadação; matérias anteriores do Fla10 (cortes 60 dias, Garotos do Ninho).
+- **Referências internas:** links para "Flamengo terá cortes no futebol..." (23/11) e "Flamengo tenta transformar potencial dos Garotos do Ninho..." (23/11).
+- **Revisão pós-publicação:** (1) tom crítico equilibrado — conferir se há espaço para resposta da gestão no texto ou direito de resposta posterior; (2) números: R$ 403 mi, R$ 140 mi, R$ 260 mi, R$ 11 mi déficit, R$ 10 mi Maricá, R$ 171,6 mi vendas, R$ 250 mi meta — conferir precisão e fontes; (3) "Meninas da Gávea" vs "Flamengo Maricá" — padronizar; (4) alt das imagens e créditos (Divulgação CRF, Museu do Flamengo, FERJ, Marcelo Côrtez/CRF); (5) cosméticos do site.
+- **Ficha editorial:** [[2026-11-27 - Reportagem Flamengo Bap cortes futuro presente]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
