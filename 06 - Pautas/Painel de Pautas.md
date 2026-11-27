@@ -3850,3 +3850,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir se arbitragem foi divulgada posteriormente e se deve ser adicionada; (2) "Flamengo Maricá" vs "Flamengo" — padronizar nomenclatura ao longo do texto; (3) confirmar se transmissão é exclusiva FlamengoTV ou se há outras plataformas; (4) alt das imagens e créditos (Arte Fla10 / Marina Garcia/FFC); (5) cosméticos do site.
 - **Ficha editorial:** [[2026-11-27 - Onde Assistir Flamengo x Fluminense final Carioca Feminino]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Onde Assistir: Tarumã x Flamengo Maricá — Copinha Feminina (27/11/2026)
+
+- **Estado:** publicada em 27/11/2026, conforme confirmação do editor.
+- **Título:** *Tarumã x Flamengo Maricá: onde assistir ao vivo, horário e informações da Copinha Feminina*.
+- **URL pública:** https://fla10.news/noticias/taruma-x-flamengo-marica-onde-assistir-ao-vivo-horario-e-informacoes-da-copinha-feminina
+- **Formato:** Onde Assistir — Serviço de jogo (Base Feminina / Copinha Feminina). Autoria: Mariana Costa.
+- **Conteúdo:** 2ª rodada do Grupo A da Copinha Feminina 2026 — Tarumã-AM x Flamengo Maricá, 27/11/2026, 21h (Brasília), Estádio do Canindé (São Paulo/SP); transmissão: TV Brasil (aberta, início 20h45) e YouTube oficial do Paulistão; contexto: Flamengo estreou vencendo Vasco 2x1 (virada), Tarumã perdeu para Palmeiras 1x3; Grupo A: Palmeiras, Vasco, Tarumã, Flamengo; líderes + 3 melhores 2ºs avançam às quartas; próximo jogo: Flamengo x Palmeiras em 30/11; ficha técnica completa.
+- **Apuração registrada:** horário e local confirmados pela FPF/organização; grade da TV Brasil confirmada (início 20h45); canal do Paulistão no YouTube como segunda opção; referência cruzada com pós-jogo da estreia (24/11).
+- **Revisão pós-publicação:** (1) "Meninas da Gávea" em peça informativa — padrão editorial é "Flamengo Maricá" para equipe principal feminina; (2) conferir se arbitragem foi divulgada e se deve ser adicionada; (3) confirmar se há mais plataformas de transmissão (ex.: FlamengoTV, CazéTV); (4) alt das imagens e créditos (Divulgação CRF); (5) cosméticos do site.
+- **Ficha editorial:** [[2026-11-27 - Onde Assistir Taruma x Flamengo Marica Copinha Feminina]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
