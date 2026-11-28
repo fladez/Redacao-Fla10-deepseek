@@ -3877,3 +3877,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) tom crítico equilibrado — conferir se há espaço para resposta da gestão no texto ou direito de resposta posterior; (2) números: R$ 403 mi, R$ 140 mi, R$ 260 mi, R$ 11 mi déficit, R$ 10 mi Maricá, R$ 171,6 mi vendas, R$ 250 mi meta — conferir precisão e fontes; (3) "Meninas da Gávea" vs "Flamengo Maricá" — padronizar; (4) alt das imagens e créditos (Divulgação CRF, Museu do Flamengo, FERJ, Marcelo Côrtez/CRF); (5) cosméticos do site.
 - **Ficha editorial:** [[2026-11-27 - Reportagem Flamengo Bap cortes futuro presente]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Pós-jogo: Flamengo goleia o Tarumã por 5 a 0 e assume liderança isolada na Copinha Feminina (27/11/2026)
+
+- **Estado:** publicada em 28/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo goleia o Tarumã por 5 a 0 e assume liderança isolada na Copinha Feminina*.
+- **URL pública:** https://fla10.news/noticias/flamengo-goleia-o-taruma-por-5-a-0-e-assume-lideranca-isolada-na-copinha-feminina
+- **Formato:** Pós-jogo — Base Feminina / Copinha Feminina. Autoria: Mariana Costa.
+- **Conteúdo:** 2ª rodada do Grupo A da Copinha Feminina 2026 — Flamengo 5 x 0 Tarumã-AM, 27/11/2026, 21h, Estádio do Canindé (São Paulo/SP); gols: Isabela Nunes (2, sendo 1 de pênalti), Campos (2), Nicolly Manuel (1); transmissão: TV Brasil e YouTube Paulistão; 1º tempo com 85% de posse, pênalti perdido por Campos (trave), gol de Isabela Nunes nos acréscimos; 2º tempo com 3 gols em 15 min (Nicolly, Campos, Isabela); 6 pontos, liderança isolada do Grupo A; próximo jogo: Flamengo x Palmeiras, 30/11, 21h, Canindé (define 1º lugar do grupo); referência cruzada com Onde Assistir publicado em 27/11.
+- **Apuração registrada:** súmula da FPF, transmissão TV Brasil/YouTube, declarações pós-jogo, dados de posse de bola (aprox. 85% no 1º tempo).
+- **Revisão pós-publicação:** (1) "Meninas da Gávea" em peça informativa — padrão editorial é "Flamengo Maricá" ou "Flamengo" para equipe principal feminina; (2) conferir minutagem exata dos gols na súmula oficial; (3) alt das imagens e créditos (Divulgação CRF, Reprodução TV Brasil); (4) cosméticos do site.
+- **Ficha editorial:** [[2026-11-28 - Pós-jogo Flamengo 5x0 Tarumã Copinha Feminina]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
