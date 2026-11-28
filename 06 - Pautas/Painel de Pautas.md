@@ -3903,3 +3903,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) "Meninas da Gávea" em peça informativa — padrão editorial é "Flamengo Maricá" para equipe principal feminina; (2) conferir minutagem exata dos gols (especialmente 50' 2T) na súmula oficial; (3) confirmar se arbitragem foi divulgada e deve ser adicionada; (4) alt das imagens e créditos (Divulgação CRF / Divulgação FFC); (5) cosméticos do site.
 - **Ficha editorial:** [[2026-11-28 - Pós-jogo Flamengo Marica 2x2 Fluminense Final Carioca Feminino]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Flamengo conhece grupos e caminho para o tetracampeonato carioca em 2027 (28/11/2026)
+
+- **Estado:** publicada em 28/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo conhece grupos e caminho para tentar o tetracampeonato carioca em 2027*.
+- **URL pública:** https://fla10.news/noticias/flamengo-conhece-grupos-e-caminho-para-tentar-o-tetracampeonato-carioca-em-2027
+- **Formato:** Notícia — Campeonato Carioca / Planejamento 2027. Autoria: Mariana Costa.
+- **Conteúdo:** FERJ sorteou grupos e definiu tabela básica do Carioca 2027 (início 13/01); Grupo A: Flamengo, Vasco, Bangu, Sampaio Corrêa, Volta Redonda, Nova Iguaçu; Grupo B: Fluminense, Botafogo, Madureira, Portuguesa, Boavista, Americano; formato: turno único cruzado (6 jogos), quartas dentro do grupo (1ºx4º, 2ºx3º), semis ida/volta, final única no Maracanã; estreia: Flamengo x Boavista (13 ou 14/01, mando do Fla); jogos 1ª fase: vs Boavista, Portuguesa, Americano, Madureira, Botafogo (Nilton Santos), Fluminense (Maracanã, período Carnaval); regulamento: titulares a partir da 3ª rodada; árbitros concederão entrevistas pós-jogo; troféu homenageia Evaristo de Macedo (tricampeão 1953/54/55 como jogador, treinador histórico); Taça Rio para eliminados nas quartas; Grupo X (rebaixamento) para não classificados.
+- **Apuração registrada:** regulamento e tabela básica da FERJ, sorteio oficial, documentos da entidade.
+- **Revisão pós-publicação:** (1) conferir datas/horários definitivos quando divulgados (alguns "a definir"); (2) "Meninas da Gávea" não aparece (peça de masculino); (3) alt das imagens e créditos (Divulgação FERJ, Arte Fla10, Reprodução FERJ); (4) cosméticos do site.
+- **Ficha editorial:** [[2026-11-28 - Noticia Flamengo conhece grupos Carioca 2027]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
