@@ -3890,3 +3890,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) "Meninas da Gávea" em peça informativa — padrão editorial é "Flamengo Maricá" ou "Flamengo" para equipe principal feminina; (2) conferir minutagem exata dos gols na súmula oficial; (3) alt das imagens e créditos (Divulgação CRF, Reprodução TV Brasil); (4) cosméticos do site.
 - **Ficha editorial:** [[2026-11-28 - Pós-jogo Flamengo 5x0 Tarumã Copinha Feminina]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Pós-jogo: Flamengo Maricá vira sobre o Fluminense, mas sofre empate no último lance da final do Carioca Feminino (27/11/2026)
+
+- **Estado:** publicada em 28/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo Maricá vira sobre o Fluminense, mas sofre empate no último lance da final do Carioca Feminino*.
+- **URL pública:** https://fla10.news/noticias/flamengo-marica-vira-sobre-o-fluminense-mas-sofre-empate-no-ultimo-lance-da-final-do-carioca-feminino
+- **Formato:** Pós-jogo — Feminino / Carioca Feminino (Final, jogo de ida). Autoria: Thiago Silva.
+- **Conteúdo:** Jogo de ida da final do Carioca Feminino 2026 — Flamengo Maricá 2 x 2 Fluminense, 27/11/2026, 15h, Estádio João Saldanha (Maricá/RJ); gols: Raquel Fernandes (Flu, 11' 1T), Núbia de pênalti (Fla, 9' 2T), Brendha (Fla, 20' 2T), Carioca (Flu, 50' 2T); Flamengo virou de 0x1 para 2x1, mas sofreu empate no último lance (50' 2T); decisão aberta para o jogo de volta; próximo jogo: 30/11, 15h, Estádio Marcelo Vieira (Xerém); em caso de novo empate, pênaltis; transmissão: FlamengoTV (YouTube); entrada gratuita; referência cruzada com Onde Assistir publicado em 27/11.
+- **Apuração registrada:** súmula da FERJ/FFC, transmissão FlamengoTV, declarações pós-jogo; horário e local confirmados.
+- **Revisão pós-publicação:** (1) "Meninas da Gávea" em peça informativa — padrão editorial é "Flamengo Maricá" para equipe principal feminina; (2) conferir minutagem exata dos gols (especialmente 50' 2T) na súmula oficial; (3) confirmar se arbitragem foi divulgada e deve ser adicionada; (4) alt das imagens e créditos (Divulgação CRF / Divulgação FFC); (5) cosméticos do site.
+- **Ficha editorial:** [[2026-11-28 - Pós-jogo Flamengo Marica 2x2 Fluminense Final Carioca Feminino]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
