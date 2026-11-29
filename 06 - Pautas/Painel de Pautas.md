@@ -4021,3 +4021,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir minutagem exata (pênalti 46' 1T = acréscimos?); (2) "João Victor" sub Léo Ortiz — confirmar lesão/opção; (3) "Valencia" = Matheus Valencia?; (4) alts imagens e créditos (Gilvan de Souza/CRF x10, Divulgação CFC); (5) cosméticos do site.
 - **Ficha editorial:** [[2026-11-29 - Analise Flamengo testa alternativas reage Couto Pereira nao sustenta vantagem]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Vídeo: Os gols do Flamengo no empate com o Coritiba (29/11/2026)
+
+- **Estado:** publicado em 29/11/2026, conforme confirmação do editor.
+- **Título:** *OS GOLS DO FLAMENGO NO EMPATE COM O CORITIBA*.
+- **URL pública:** https://fla10.news/videos/os-gols-do-flamengo-no-empate-com-o-coritiba
+- **Formato:** Vídeo — Gols. Autoria: Redação Fla10.
+- **Conteúdo:** vídeo com os dois gols do Flamengo no empate 2x2 com o Coritiba pela 37ª rodada do Brasileirão 2026: Pedro (pênalti, 46' 1T, 21º gol, iguala Viveros na artilharia) e Samuel Lino (virada, 17' 2T); inserido no corpo do pós-jogo "Flamengo reage, vira, mas sofre empate..." e na análise "Flamengo testa alternativas..."; categoria Gols; 5 visualizações na verificação.
+- **Inserções:** incorporado ao pós-jogo (Thiago Silva) sob intertítulo "Assista aos gols do Flamengo no empate com o Coritiba" e à análise (Mariana Costa) com chamada "Assista aos gols do Flamengo no empate com o Coritiba".
+- **Revisão pós-publicação:** (1) título em caixa alta — padronizar para "Os gols do Flamengo..." no SEO; (2) página sem descrição, duração, créditos de edição ou link para a cobertura escrita; (3) cosméticos do site.
+- **Ficha editorial:** [[2026-11-29 - Video Os gols do Flamengo no empate com o Coritiba]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
