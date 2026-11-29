@@ -4034,3 +4034,17 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) título em caixa alta — padronizar para "Os gols do Flamengo..." no SEO; (2) página sem descrição, duração, créditos de edição ou link para a cobertura escrita; (3) cosméticos do site.
 - **Ficha editorial:** [[2026-11-29 - Video Os gols do Flamengo no empate com o Coritiba]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Raio-X Tático: Coritiba explora os espaços do Flamengo, mas não consegue conter a reação rubro-negra (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação do editor.
+- **Título:** *Coritiba explora os espaços do Flamengo, mas não consegue conter a reação rubro-negra*.
+- **URL pública:** https://fla10.news/raio-x/coritiba-explora-os-espacos-do-flamengo-mas-nao-consegue-conter-a-reacao-rubro-negra
+- **Formato:** Raio-X Tático — Análise Tática aprofundada. Autoria: Redação NRN.
+- **Conteúdo:** análise tática aprofundada do empate 2x2 Coritiba x Flamengo (37ª rodada): estruturas iniciais (4-3-3 x 4-3-3); Coritiba: compactação, transições rápidas, Josué protagonista (gol + assistência, calcanhar para Tinga), exploração de espaços nas costas da defesa rubro-negra, compactação baixa; Flamengo 1T: posse sem intensidade, baixa pressão pós-perda, falha de Léo Ortiz no 1º gol, Luiz Araújo/Freitas discretos; intervalo: entradas Lino, Jorginho, Valencia — Lino + Jorginho deram profundidade, passe vertical, virada aos 17'; mas falha na transição defensiva: empate Tinga 19' (passe calcanhar Josué) em 2 min; análise por setores: meio-campo (Fla mais posse/qualidade, Coritiba mais eficiência em transição), laterais (Coritiba achou caminhos, Fla ganhou com Lino), ataque (Pedro referência, Lino desequilíbrio, Josué decisivo), defesa/transição (Fla não protegeu vantagem, não reorganizou); xG: Fla 2.8 x 0.89 Coritiba; posse Fla 64% x 36%; finalizações 19x16 (7 no alvo cada); conclusão: Fla superior em volume/xG, mas não protegeu vantagem; Coritiba executou proposta mas limitou-se a defender; problema central: distância entre ambição ofensiva e proteção defensiva rubro-negra.
+- **Dados/métricas:** posse 64% x 36%; finalizações 19x16 (7 no alvo cada); xG 2.8 x 0.89; passes, recuperações, transições.
+- **Apuração registrada:** tracking/visualização de jogo, dados Statz.ai/Sportmonks/FBref, súmula CBF, escalações oficiais.
+- **Revisão pós-publicação:** (1) conferir autoria "Redação NRN" vs padrão "Robson Corrêa" para Raio-X; (2) "explora os espaços" vs "explora falhas" no título da página — padronizar; (3) xG 2.8 x 0.89 conferir fonte; (4) alt das imagens e créditos (Gilvan de Souza/CRF x8); (5) cosméticos do site.
+- **Ficha editorial:** [[2026-11-29 - Raio-X Tatico Coritiba explora espacos Flamengo nao contem reacao]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
