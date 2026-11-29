@@ -3955,3 +3955,17 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir escalações oficiais 1h antes do jogo (Emerson Royal vs Wesley, Paquetá vs Jorginho, Carrascal vs Arrascaeta, Luiz Araújo como opção); (2) "Rossi opção técnica" confirmado com comissão; (3) alt das imagens e créditos (Adriano Fontes/CRF, Gilvan de Souza/CRF); (4) cosméticos do site.
 - **Ficha editorial:** [[2026-11-29 - Pre-jogo Coritiba x Flamengo recordes historico Pedro artilharia]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Flamengo na História: Lydia von Ihering, a rubro-negra que rompeu barreiras (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação do editor.
+- **Título:** *Lydia von Ihering: a rubro-negra que rompeu barreiras e ajudou a abrir caminho para as mulheres no esporte*.
+- **URL pública:** https://fla10.news/flahistoria/lydia-von-ihering-a-rubro-negra-que-rompeu-barreiras-e-ajudou-a-abrir-caminho-para-as-mulheres-no-esporte
+- **Formato:** Flamengo na História — Reportagem histórica / Memória. Autoria: Redação Fla10.
+- **Conteúdo:** perfil biográfico de Elisabeth Lydia von Ihering Jung, pioneira do esporte feminino no Flamengo nas décadas de 1920/1930; multiatleta (natação, remo, vôlei, basquete, esgrima, ginástica, tênis, corrida); vitória no remo 1929 com Elza Reiner; fundadora da Phalange Feminina (1928), primeira organização de torcedoras/mulheres atletas do clube; primeira mulher a apitar partidas de basquete (Rio e Niterói); rainha da embaixada brasileira nos Jogos Olímpicos de Los Angeles 1932; madrinha do remo rubro-negro; uso pioneiro de calças femininas; declaração ao Jornal dos Sports (1930): "Faço esporte por esporte... O que me orgulha é defender as cores do meu querido Flamengo"; entrevista ao Museu da Pessoa (2001); vídeo incorporado.
+- **Fontes primárias:** acervo histórico do Flamengo, Jornal dos Sports (época), Museu da Pessoa (entrevista 2001), recortes de imprensa preservados.
+- **Referências internas:** link para "Flamengo na História: Há 27 anos, Mercosul 1999" (23/11) e "Flamengo na História: Leônidas da Silva" (15/11).
+- **Revisão pós-publicação:** (1) conferir grafia completa do nome (Elisabeth Lydia von Ihering Jung); (2) distinguir "rainha da embaixada" de "atleta olímpica" — não competiu nos Jogos; (3) alt das imagens e créditos (Acervo); (4) vídeo Museu da Pessoa funcional; (5) cosméticos do site.
+- **Ficha editorial:** [[2026-11-29 - Flamengo na Historia Lydia von Ihering pioneira]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
