@@ -3916,3 +3916,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir datas/horários definitivos quando divulgados (alguns "a definir"); (2) "Meninas da Gávea" não aparece (peça de masculino); (3) alt das imagens e créditos (Divulgação FERJ, Arte Fla10, Reprodução FERJ); (4) cosméticos do site.
 - **Ficha editorial:** [[2026-11-28 - Noticia Flamengo conhece grupos Carioca 2027]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Onde Assistir: Coritiba x Flamengo — Brasileirão 37ª rodada (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação do editor.
+- **Título:** *Coritiba x Flamengo: onde assistir ao vivo, horário, escalações e arbitragem pelo Brasileirão*.
+- **URL pública:** https://fla10.news/noticias/coritiba-x-flamengo-onde-assistir-ao-vivo-horario-escalacoes-e-arbitragem-pelo-brasileirao
+- **Formato:** Onde Assistir — Serviço de jogo (Brasileirão). Autoria: Thiago Silva.
+- **Conteúdo:** 37ª rodada do Brasileirão 2026 — Coritiba x Flamengo, 29/11/2026, 16h, Estádio Couto Pereira (Curitiba/PR); transmissão: TV Globo (aberta) e Premiere (pay-per-view); Flamengo campeão com 80 pts, Coritiba 45 pts buscando vaga continental; arbitragem: Fernando Antônio Mendes de Salles Nascimento Filho (PA), assistentes Fernanda Nandrea Gomes Antunes (MG) e Daniella Coutinho Pinto (BA), VAR Diego Pombo Lopez (BA); provável Coritiba: Pedro Morisco; Tinga, Jacy, Maicon, Felipe Jonatan; Thiago Santos, Sebastián Gómez, Nicolás Fonseca, Josué; Breno Lopes, Pedro Rocha; provável Flamengo: Andrew; Wesley/Varela, Léo Ortiz, Vitão, Ayrton Lucas; Pulgar, Jorginho, Arrascaeta; Carrascal, Samuel Lino, Pedro; desfalques Fla: Bruno Henrique (conjuntivite), Léo Pereira (dores musculares), Plata (luxação cotovelo), Alex Sandro (suspenso 3º amarelo), Rossi (opção técnica); referência cruzada com Carioca 2027 e reportagem sobre cortes.
+- **Apuração registrada:** designação de arbitragem CBF, grade de transmissão Globo/Premiere, informações de desfalques do Flamengo, tabela de classificação.
+- **Revisão pós-publicação:** (1) conferir escalações oficiais 1h antes do jogo; (2) "Rossi opção técnica" — confirmar com comissão; (3) alt das imagens e créditos (Arte Fla10, Divulgação CFC); (4) cosméticos do site.
+- **Ficha editorial:** [[2026-11-29 - Onde Assistir Coritiba x Flamengo Brasileirao 37]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
