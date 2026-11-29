@@ -4048,3 +4048,20 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir autoria "Redação NRN" vs padrão "Robson Corrêa" para Raio-X; (2) "explora os espaços" vs "explora falhas" no título da página — padronizar; (3) xG 2.8 x 0.89 conferir fonte; (4) alt das imagens e créditos (Gilvan de Souza/CRF x8); (5) cosméticos do site.
 - **Ficha editorial:** [[2026-11-29 - Raio-X Tatico Coritiba explora espacos Flamengo nao contem reacao]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Pauta aberta — Onde Assistir: Flamengo x Palmeiras — Copinha Feminina 2026, 3a rodada (30/11/2026)
+
+- **Estado:** pauta aberta — producao domingo manha (30/11) para jogo noite
+- **Título sugerido:** *Flamengo x Palmeiras: onde assistir ao vivo, horário e informações da Copinha Feminina*
+- **URL prevista:** https://fla10.news/noticias/flamengo-x-palmeiras-onde-assistir-ao-vivo-horario-e-informacoes-da-copinha-feminina
+- **Formato:** Onde Assistir — Servico de jogo (Base Feminina / Copinha Feminina). Autoria sugerida: Mariana Costa.
+- **Conteúdo:** 3a rodada Grupo A da Copinha Feminina 2026 — Flamengo x Palmeiras, 30/11/2026, 21h (Brasilia), Estadio do Canindé (São Paulo/SP); transmissao: TV Brasil (aberta, inicio 20h45) e YouTube oficial do Paulistão; contexto: Flamengo lider com 6 pts (2V), Palmeiras 2o com 4 pts (1V-1E-1D); Fla joga pelo empate para ser 1o; Palmeiras so vence; avancam: lideres de cada grupo + 3 melhores 2os; quartas: 1o A x 2o B (ou melhor 2o); criterios desempate; provaveis escalações; ficha tecnica completa.
+- **Apuracao necessaria (manha 30/11):** confirmar horario definitivo (FPF/Paulistão); confirmar transmissao TV Brasil (grade domingo noite); confirmar YouTube Paulistão (link canal); arbitragem (FPF divulga sabado/domingo); provavel escalação Flamengo (treino sabado / info Celso Silva); provavel escalação Palmeiras (info tecnico / imprensa SP); desfalques / suspensoes; cenario classificacao atualizado (Vasco joga antes? simultaneo?).
+- **Referencias internas:** [Onde Assistir Tarumã x Flamengo Maricá — 2a rodada] (27/11, Mariana Costa); [Pos-jogo Flamengo 5x0 Tarumã] (28/11, Mariana Costa); [Flamengo Maricá x Fluminense — Final Carioca Feminino] (mesmo dia 30/11, 15h).
+- **Checagens obrigatorias:** horario 21h confirmado (nao 15h/18h/20h); transmissao TV Brasil + YouTube Paulistão confirmada (nao FlamengoTV/CazéTV); arbitragem oficial FPF; escalações baseadas em info real; cenario classificacao correto; link YouTube Paulistão funcional; alt imagens/creditos.
+- **Ficha editorial:** [[2026-11-30 - Onde Assistir Flamengo x Palmeiras Copinha Feminina]].
+- **Entrega prevista:** Publicado domingo 30/11 ate 12h (tempo para indexacao antes do jogo 21h).
+- **Autor sugerido:** Mariana Costa (mesma da 2a rodada).
+- **Formato:** Onde Assistir — Servico de jogo (Base Feminina / Copinha Feminina).
+- **Secao:** Base.

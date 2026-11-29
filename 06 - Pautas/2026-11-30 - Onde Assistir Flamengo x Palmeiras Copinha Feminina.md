@@ -37,6 +37,7 @@ Jogo decisivo para classificacao final do grupo. Flamengo joga pelo empate; Palm
 - Cenario: Flamengo campeao invicto? Palmeiras precisa vencer?
 
 ### Como chegam as equipes (3-4 paragrafos cada)
+
 **Flamengo (lider, 6 pts):**
 - 2V em 2 jogos: 2x1 Vasco (virada), 5x0 Tarumã
 - Artilheiras: Isabela Nunes (2 gols), Campos (2), Nicolly Manuel, Brendha, Dudinha, Laura Mariah, Maria Fernanda
