@@ -3929,3 +3929,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir escalações oficiais 1h antes do jogo; (2) "Rossi opção técnica" — confirmar com comissão; (3) alt das imagens e créditos (Arte Fla10, Divulgação CFC); (4) cosméticos do site.
 - **Ficha editorial:** [[2026-11-29 - Onde Assistir Coritiba x Flamengo Brasileirao 37]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Notícia: Nação tem quatro representantes na votação do Transfermarkt; torcida faz campanha por Samuel Lino (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação do editor.
+- **Título:** *Nação tem quatro representantes do Flamengo na votação do Transfermarkt; torcida faz campanha por Samuel Lino*.
+- **URL pública:** https://fla10.news/noticias/nacao-tem-quatro-representantes-do-flamengo-na-votacao-do-transfermarkt-torcida-faz-campanha-por-samuel-lino
+- **Formato:** Notícia — Profissional / Premiação / Engajamento digital. Autoria: Mariana Costa.
+- **Conteúdo:** quatro jogadores do Flamengo concorrem ao prêmio Jogador da Temporada do Transfermarkt: Samuel Lino, Léo Pereira, Léo Ortiz, Jorge Carrascal; torcida mobiliza campanha nas redes focada em Lino (16 gols, 13 assistências em 56 jogos em 2026); referência a 2025: Arrascaeta venceu como melhor jogador do Brasileirão (49,4%) e melhor meio-campista (75,6%); Léo Ortiz foi melhor defensor em 2025; Lino eleito jogador mais importante do Flamengo em 2026 (enquete ge, 54,13%) e Jogador do Mês de agosto (CBF); link direto para votação: https://www.transfermarkt.com.br/tmWahl/Spieler; descrição das qualidades de cada jogador rubro-negro na disputa.
+- **Apuração registrada:** levantamento UOL (números de Lino), enquete ge, premiação CBF, página oficial de votação Transfermarkt, resultados 2025.
+- **Revisão pós-publicação:** (1) conferir se link de votação está ativo e correto; (2) "Meninas da Gávea" não aparece (peça de masculino); (3) alt das imagens e créditos (Reprodução, Gilvan de Souza/CRF, Adriano Fontes/CRF); (4) cosméticos do site.
+- **Ficha editorial:** [[2026-11-29 - Noticia Nacao quatro representantes Transfermarkt campanha Lino]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
