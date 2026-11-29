@@ -3969,3 +3969,17 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir grafia completa do nome (Elisabeth Lydia von Ihering Jung); (2) distinguir "rainha da embaixada" de "atleta olímpica" — não competiu nos Jogos; (3) alt das imagens e créditos (Acervo); (4) vídeo Museu da Pessoa funcional; (5) cosméticos do site.
 - **Ficha editorial:** [[2026-11-29 - Flamengo na Historia Lydia von Ihering pioneira]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Análise: Mesmo campeão, Flamengo planeja 2027 sem definir comando do futebol (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação do editor.
+- **Título:** *Mesmo campeão, Flamengo começa a planejar 2027 sem conseguir definir o comando do futebol*.
+- **URL pública:** https://fla10.news/noticias/mesmo-campeao-flamengo-comeca-a-planejar-2027-sem-conseguir-definir-o-comando-do-futebol
+- **Formato:** Análise / Reportagem — Profissional / Planejamento 2027. Autoria: Miguel Sampaio.
+- **Conteúdo:** análise sobre indefinições no planejamento 2027 apesar do título: futuro de Leonardo Jardim (cláusula de saída sem multa ao fim de 2026, deseja contrato anual); José Boto (contrato até dez/2026, não confirmado, admitiu condução diferente da demissão de Filipe Luís); mudança no organograma: possível cargo executivo integrando planejamento admin/financeiro ao esportivo (nomes: José María Gallego/Real Betis, Alessandro Brito/Crystal Palace); saída de Andrii Fedchenkov (chefe scouting) para Liverpool; renovações pendentes: Léo Pereira (contraproposta, dificuldade financeira) e Pedro (oferta inicial, resposta após Brasileirão/artilharia); Bap precisa definir comando e estrutura antes da janela de transferências; tese: título não esconde problemas de gestão, necessidade de modelo estável.
+- **Fontes/referências:** entrevistas ge (Jardim, Boto), apuração ge sobre organograma/nomes, declarações Boto sobre Filipe Luís, dados contratuais.
+- **Referências internas:** links para pré-jogo Coritiba x Flamengo (hoje), reportagem cortes Bap (27/11), Garotos do Ninho (23/11).
+- **Revisão pós-publicação:** (1) conferir se cláusula de Jardim é "sem multa para ambas as partes" ou só clube; (2) "Boto admite condução diferente de Filipe Luís" — confirmar aspas exatas; (3) nomes Gallego/Alessandro: deixar claro que são possibilidades em avaliação, não confirmados; (4) alt das imagens e créditos (Adriano Fontes/CRF, Reprodução, Gilvan de Souza/CRF, Adriano Fontes/CRF x2, Gilvan de Souza/CRF); (5) cosméticos do site.
+- **Ficha editorial:** [[2026-11-29 - Analise Mesmo campeao Flamengo planeja 2027 sem definir comando]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
