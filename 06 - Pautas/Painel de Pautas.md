@@ -4008,3 +4008,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) tom autoral e memória afetiva sem melodrama — conferir aderência ao formato "Depois do Apito"; (2) evitar generalização "o time entrou em ritmo de descanso" — contextualizar como leitura subjetiva; (3) alt da ilustração da coluna; (4) bio do autor no rodapé; (5) cosméticos do site.
 - **Ficha editorial:** [[2026-11-29 - Coluna O campeonato nao terminou mas o Flamengo parece ter entrado em ritmo de descanso]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Análise: Flamengo testa alternativas, reage no Couto Pereira, mas não consegue sustentar a vantagem (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação do editor.
+- **Título:** *Análise: Flamengo testa alternativas, reage no Couto Pereira, mas não consegue sustentar a vantagem*.
+- **URL pública:** https://fla10.news/noticias/analise-flamengo-testa-alternativas-reage-no-couto-pereira-mas-nao-consegue-sustentar-a-vantagem
+- **Formato:** Análise tática/jornalística — Brasileirão. Autoria: Mariana Costa.
+- **Conteúdo:** análise do empate 2x2 Coritiba x Flamengo (37ª rodada) com foco nas alternativas testadas por Jardim: Andrew (respondeu bem, alternativa confiável), Freitas (participou do pênalti, oportunidade parcial), Vitão (avaliação dependente de dificuldades coletivas), Luiz Araújo (discreto, substituído por Lino), Valencia (discreto, sem impacto), Léo Ortiz (falha no 1º gol), Emerson Royal (ativo na construção), Carrascal (dificuldades, substituído por Arrascaeta). Primeiro tempo: Fla pouco intenso, Coritiba mais disposto, gol de Josué (18'), pênalti de Pedro (46', 21 gols = Viveros). Segundo tempo: entradas de Lino (gol da virada, 17'), Jorginho (organização, assistência), Valencia; virada aos 17', empate de Tinga aos 19' (passe de calcanhar de Josué). Josué destaque do Coritiba (gol + assistência, expôs falhas defensivas). Pedro 21 gols = Viveros na artilharia; disputa segue na última rodada (Fla x Chapecoense). Lição: elenco forte precisa manter concentração e organização nas alternativas; Fla 81 pts, próximo: 84 pts vs Chapecoense (recorde 2º melhor = Atlético-MG 2021, 90 pts Fla 2019). Referências cruzadas: pós-jogo (Thiago Silva), coluna Miguel Sampaio, análise planejamento 2027.
+- **Apuração registrada:** súmula CBF, escalações oficiais, declarações Jardim, dados artilharia, súmula oficial.
+- **Revisão pós-publicação:** (1) conferir minutagem exata (pênalti 46' 1T = acréscimos?); (2) "João Victor" sub Léo Ortiz — confirmar lesão/opção; (3) "Valencia" = Matheus Valencia?; (4) alts imagens e créditos (Gilvan de Souza/CRF x10, Divulgação CFC); (5) cosméticos do site.
+- **Ficha editorial:** [[2026-11-29 - Analise Flamengo testa alternativas reage Couto Pereira nao sustenta vantagem]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
