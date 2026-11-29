@@ -3996,3 +3996,15 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir minutagem exata dos gols na súmula (46' 1T = acréscimos?); (2) "João Victor" entrou no lugar de Léo Ortiz — confirmar se foi lesão ou opção; (3) "Valencia" entrou no lugar de Joaquín Freitas — confirmar nome (Matheus Valencia?); (3) alt das imagens e créditos (Gilvan de Souza/CRF x6); (4) cosméticos do site.
 - **Ficha editorial:** [[2026-11-29 - Pos-jogo Coritiba 2x2 Flamengo Brasileirao 37]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Coluna: O campeonato não terminou, mas o Flamengo parece ter entrado em ritmo de descanso (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação do editor.
+- **Título:** *O campeonato não terminou, mas o Flamengo parece ter entrado em ritmo de descanso*.
+- **URL pública:** https://fla10.news/colunas/o-campeonato-nao-terminou-mas-o-flamengo-parece-ter-entrado-em-ritmo-de-descanso
+- **Formato:** Coluna de opinião — "Depois do Apito" (caderno). Autoria: Miguel Sampaio.
+- **Conteúdo:** crônica pós-jogo Coritiba 2x2 Flamengo — diferença entre jogar sem pressão e jogar sem responsabilidade; Flamengo confundiu tranquilidade com acomodação; reação e virada seguida de empate imediato mostram duas versões do time; Pedro (21 gols, artilharia), Lino (gol da virada), Jorginho (assistência) são positivos individuais; time não protegeu vantagem; mentalidade de campeão não pode terminar com a taça; planejamento 2027 exige identidade de jogo e cobrança; festa da taça quarta no Maracanã não pode virar complacência; "exigência não deveria precisar de calendário para voltar a funcionar". Referências internas: colunas "Entre as vaias e os aplausos" (26/11) e "O décimo título não precisou pedir licença" (21/11).
+- **Revisão pós-publicação:** (1) tom autoral e memória afetiva sem melodrama — conferir aderência ao formato "Depois do Apito"; (2) evitar generalização "o time entrou em ritmo de descanso" — contextualizar como leitura subjetiva; (3) alt da ilustração da coluna; (4) bio do autor no rodapé; (5) cosméticos do site.
+- **Ficha editorial:** [[2026-11-29 - Coluna O campeonato nao terminou mas o Flamengo parece ter entrado em ritmo de descanso]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
