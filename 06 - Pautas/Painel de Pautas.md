@@ -3942,3 +3942,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir se link de votação está ativo e correto; (2) "Meninas da Gávea" não aparece (peça de masculino); (3) alt das imagens e créditos (Reprodução, Gilvan de Souza/CRF, Adriano Fontes/CRF); (4) cosméticos do site.
 - **Ficha editorial:** [[2026-11-29 - Noticia Nacao quatro representantes Transfermarkt campanha Lino]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Pré-jogo: Coritiba x Flamengo — campeão busca recorde histórico e Pedro mira artilharia (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação do editor.
+- **Título:** *Coritiba x Flamengo: campeão brasileiro busca recorde histórico e Pedro mira artilharia no Couto Pereira*.
+- **URL pública:** https://fla10.news/noticias/coritiba-x-flamengo-campeao-brasileiro-busca-recorde-historico-e-pedro-mira-artilharia-no-couto-pereira
+- **Formato:** Pré-jogo analítico + Serviço de jogo — Brasileirão. Autoria: Thiago Silva.
+- **Conteúdo:** 37ª rodada — Coritiba x Flamengo, 29/11/2026, 16h, Couto Pereira (Curitiba/PR); Fla campeão com 80 pts busca superar 84 pts do Atlético-MG 2021 (2º melhor campanha pontos corridos 20 clubes); Pedro 20 gols disputa artilharia com Viveros (Athletico, 21); Coritiba 45 pts (12º) busca Sul-Americana; desfalques Fla: Alex Sandro (suspenso), Léo Pereira, Bruno Henrique, Plata (físicos), Rossi (opção técnica); provável Fla: Andrew; Emerson Royal, Léo Ortiz, Vitão, Ayrton Lucas; Pulgar, Paquetá/Jorginho, Carrascal/Arrascaeta; Luiz Araújo, Pedro, Samuel Lino; provável Coxa: Pedro Morisco; Tinga, Jacy, Tiago Cóser, Bruno Melo; Thiago Santos, Nicolás Fonseca, Sebastián Gómez, Josué; Breno Lopes, Pedro Rocha (técnico Guila Bossle); arbitragem: Fernando Antônio Mendes (PA), assistentes Fernanda Nandrea (MG) e Daniella Coutinho (BA), VAR Diego Pombo Lopez (BA); transmissão: TV Globo + Premiere + ge + FlamengoTV (narração João Guilherme / Athirson); referência cruzada com Onde Assistir publicado hoje cedo.
+- **Apuração registrada:** designação CBF, grade Globo/Premiere, desfalques confirmados pelo clube, treino sábado, declarações Jardim, tabela classificação.
+- **Revisão pós-publicação:** (1) conferir escalações oficiais 1h antes do jogo (Emerson Royal vs Wesley, Paquetá vs Jorginho, Carrascal vs Arrascaeta, Luiz Araújo como opção); (2) "Rossi opção técnica" confirmado com comissão; (3) alt das imagens e créditos (Adriano Fontes/CRF, Gilvan de Souza/CRF); (4) cosméticos do site.
+- **Ficha editorial:** [[2026-11-29 - Pre-jogo Coritiba x Flamengo recordes historico Pedro artilharia]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
