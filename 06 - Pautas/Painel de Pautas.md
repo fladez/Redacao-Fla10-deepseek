@@ -3983,3 +3983,16 @@ Sempre que o editor informar que uma matéria foi publicada e fornecer sua URL, 
 - **Revisão pós-publicação:** (1) conferir se cláusula de Jardim é "sem multa para ambas as partes" ou só clube; (2) "Boto admite condução diferente de Filipe Luís" — confirmar aspas exatas; (3) nomes Gallego/Alessandro: deixar claro que são possibilidades em avaliação, não confirmados; (4) alt das imagens e créditos (Adriano Fontes/CRF, Reprodução, Gilvan de Souza/CRF, Adriano Fontes/CRF x2, Gilvan de Souza/CRF); (5) cosméticos do site.
 - **Ficha editorial:** [[2026-11-29 - Analise Mesmo campeao Flamengo planeja 2027 sem definir comando]].
 - **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
+
+
+## Publicação confirmada — Pós-jogo: Flamengo reage, vira, mas sofre empate do Coritiba no Couto Pereira (29/11/2026)
+
+- **Estado:** publicada em 29/11/2026, conforme confirmação do editor.
+- **Título:** *Flamengo reage, vira, mas sofre empate do Coritiba em jogo movimentado no Couto Pereira*.
+- **URL pública:** https://fla10.news/noticias/flamengo-reage-vira-mas-sofre-empate-do-coritiba-em-jogo-movimentado-no-couto-pereira
+- **Formato:** Pós-jogo — Brasileirão. Autoria: Thiago Silva.
+- **Conteúdo:** 37ª rodada — Coritiba 2 x 2 Flamengo, 29/11/2026, 16h, Couto Pereira (Curitiba/PR); gols: Josué (18' 1T) e Tinga (19' 2T) para Coritiba; Pedro (46' 1T, pênalti) e Samuel Lino (17' 2T) para Flamengo; Flamengo 81 pts (campeão), Coritiba 45 pts; Pedro 21 gols (empata com Viveros na artilharia); Samuel Lino gol da virada; Jorginho assistência; Joaquín Freitas e Valencia estreiam/ganham minutos; Andrew defesa importante; escalações oficiais: Fla — Andrew; Emerson Royal, Léo Ortiz (João Victor), Vitão, Ayrton Lucas; Pulgar (Jorginho), Paquetá, Carrascal (Arrascaeta); Luiz Araújo (Samuel Lino), Pedro, Joaquín Freitas (Valencia); Coxa — Pedro Morisco; Tinga, Tiago Cóser, Jacy, Bruno Melo; Thiago Santos, Sebastián Gómez, Nicolás Fonseca; Breno Lopes, Josué, Pedro Rocha; arbitragem: Fernando Antonio Mendes (PA), VAR Diego Pombo Lopez; próximo: Flamengo x Chapecoense, 02/12, 21:30, Maracanã (entrega da taça); referência cruzada com análise planejamento 2027 (Miguel Sampaio) e pré-jogo/Carioca 2027.
+- **Apuração registrada:** súmula CBF, declarações Jardim/zona mista, súmula oficial, escalações confirmadas, dados artilharia.
+- **Revisão pós-publicação:** (1) conferir minutagem exata dos gols na súmula (46' 1T = acréscimos?); (2) "João Victor" entrou no lugar de Léo Ortiz — confirmar se foi lesão ou opção; (3) "Valencia" entrou no lugar de Joaquín Freitas — confirmar nome (Matheus Valencia?); (3) alt das imagens e créditos (Gilvan de Souza/CRF x6); (4) cosméticos do site.
+- **Ficha editorial:** [[2026-11-29 - Pos-jogo Coritiba 2x2 Flamengo Brasileirao 37]].
+- **Registro editorial:** publicação confirmada pelo editor; pauta encerrada e incluída no histórico de publicações. Correções no portal dependem do editor.
